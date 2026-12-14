@@ -1,0 +1,9 @@
+{
+  "slug": "xinli-slidecraft",
+  "name": "Slidecraft · AI 演示工作台",
+  "category": "productivity",
+  "tagline": "先审大纲，再生成可编辑的 PPT",
+  "description": "输入主题与材料，通过 Anna AI 生成大纲，确认后生成幻灯片。支持直接编辑文字、增删排序页面、三种主题、原生图表编辑、JSON 备份和可编辑 PPTX 导出。示例明确标记，AI 失败保留草稿，默认不自动重试。",
+  "version": "0.1.0",
+  "changelog": "首个版本：大纲确认、AI 生成、文本与图表编辑、PPTX 导出。"
+}

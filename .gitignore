@@ -1,0 +1,8 @@
+node_modules/
+.anna/
+.env
+.env.*
+credentials.json
+*.pptx
+*.zip
+__pycache__/

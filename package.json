@@ -1,0 +1,25 @@
+{
+  "name": "anna-slidecraft",
+  "version": "1.0.0",
+  "description": "Anna AI presentation app with editable native PPTX export",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "anna-app dev",
+    "validate": "anna-app validate --strict",
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8080 --directory bundle",
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@anna-ai/cli": "^0.1.74",
+    "pptxgenjs": "^4.0.1"
+  },
+  "private": true
+}
