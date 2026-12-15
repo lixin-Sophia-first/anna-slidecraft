@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "deck": {
+    "title": "把想法变成清晰的演示",
+    "slides": [
+      {
+        "layout": "cover",
+        "title": "让每一次表达，\n都有清晰的起点。",
+        "subtitle": "Slidecraft · AI 演示工作台",
+        "points": [
+          "从一个想法，到一份可以继续编辑的 PPT"
+        ],
+        "chart": null
+      },
+      {
+        "layout": "split",
+        "title": "先确定故事，再打磨页面",
+        "subtitle": "把时间花在内容上，而不是反复排版。",
+        "points": [
+          "01  输入主题、受众和你的原始材料",
+          "02  先检查大纲，确认叙事顺序",
+          "03  生成内容后逐页修改，导出可编辑文件"
+        ],
+        "chart": null
+      },
+      {
+        "layout": "chart",
+        "title": "用数据，让重点更直观",
+        "subtitle": "示例数据，仅用于演示编辑与导出。",
+        "points": [
+          "点击右侧数据面板即可修改标签、数值和图表类型。"
+        ],
+        "chart": {
+          "type": "bar",
+          "title": "示例：各阶段完成数量",
+          "unit": "项",
+          "labels": [
+            "需求",
+            "设计",
+            "开发",
+            "验证"
+          ],
+          "values": [
+            12,
+            9,
+            7,
+            5
+          ]
+        }
+      }
+    ]
+  },
+  "outline": null,
+  "theme": "paper",
+  "brief": {
+    "topic": "把想法变成清晰的演示",
+    "audience": "初次使用者",
+    "source": "",
+    "count": 3,
+    "language": "zh-CN"
+  },
+  "updatedAt": 0
+}
